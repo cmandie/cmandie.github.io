@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clergy Mandizvidza – Portfolio</title>
+    <title>Clergy Mandizvidza – Automation, Electrical & Energy Systems Engineer</title>
 
     <style>
         * { box-sizing: border-box; }
@@ -13,6 +13,7 @@
             font-family: Arial, sans-serif;
             background-color: #f7f9fc;
             color: #333;
+            line-height: 1.6;
         }
 
         /* HEADER */
@@ -22,7 +23,7 @@
             align-items: center;
             background-color: #1e3a8a;
             padding: 12px 20px;
-            flex-wrap: wrap; /* IMPORTANT FOR MOBILE */
+            flex-wrap: wrap;
         }
 
         .logo-section {
@@ -49,7 +50,7 @@
         .nav-links {
             display: flex;
             gap: 15px;
-            flex-wrap: wrap; /* FIXES OVERFLOW */
+            flex-wrap: wrap;
             margin-top: 10px;
         }
 
@@ -78,29 +79,65 @@
             position: absolute;
             top: 0; left: 0;
             width: 100%; height: 100%;
-            background: rgba(0,0,0,0.45);
+            background: rgba(15, 23, 42, 0.65);
         }
 
-        .hero h1, .hero h2, .hero p {
+        .hero h1, .hero h2, .hero p, .hero-tags {
             position: relative;
             z-index: 2;
+        }
+
+        .hero-tags {
+            font-weight: bold;
+            color: #93c5fd;
+            letter-spacing: 0.5px;
+            margin-top: 10px;
         }
 
         /* MAIN CONTENT */
         .container {
             max-width: 900px;
             margin: 40px auto;
-            padding: 0 20px; /* IMPORTANT FOR MOBILE */
+            padding: 0 20px;
         }
 
         h2 {
             color: #1e3a8a;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h3 {
+            color: #1e40af;
+            margin-top: 25px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
         }
 
         hr {
             margin: 30px 0;
             border: 0;
             border-top: 2px solid #1e3a8a;
+        }
+
+        .contact-links a {
+            color: #1e3a8a;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
         }
 
         footer {
@@ -113,8 +150,8 @@
 
         /* MOBILE BREAKPOINT */
         @media (max-width: 600px) {
-            .hero h1 { font-size: 32px; }
-            .hero h2 { font-size: 20px; }
+            .hero h1 { font-size: 30px; }
+            .hero h2 { font-size: 19px; }
             .hero p { font-size: 15px; }
 
             .logo-text { font-size: 18px; }
@@ -137,7 +174,7 @@
 
 <div class="topnav">
     <div class="logo-section">
-        <img src="pv-mounting-for-commercial-borehole.jpeg" alt="Profile Photo">
+        <img src="pv-mounting-for-commercial-borehole.jpeg" alt="Clergy Mandizvidza Profile Photo">
         <div class="logo-text">Clergy Mandizvidza</div>
     </div>
 
@@ -152,73 +189,67 @@
 <div class="hero">
     <h1>Clergy Mandizvidza</h1>
     <h2>Automation, Electrical & Energy Systems Engineer</h2>
+    <p class="hero-tags">HV/LV Distribution | Industrial Automation (PLC/SCADA) | BESS & Renewables | OT Cybersecurity</p>
     <p>
-        Multi-skilled engineer with hands-on expertise across electrical distribution networks,
-        industrial automation, renewable energy systems, and operational technology (OT).
+        Multi-skilled engineer bridging physical plant assets and regional grid infrastructure with secure digital control technologies across UK manufacturing and energy sectors.
     </p>
 </div>
 
 <div class="container">
 
-    <h2>🚀 Professional Profile</h2>
+    <h2><i class="fa-solid fa-user-gear"></i> Professional Summary</h2>
     <p>
-        I am a cross-disciplinary Maintenance and Systems Engineer with 6+ years of international experience
-        across electrical distribution networks, industrial automation, renewable energy systems, and
-        fluid-handling plant operations. My work bridges physical engineering assets (Operational Technology) with modern digital
-        control technologies (IT Infrastructure).
+        Cross-disciplinary Maintenance and Systems Engineer with 6+ years of international experience across electrical distribution networks, fast-paced manufacturing plant operations, and commercial renewable energy systems. Proven track record of integrating Operational Technology (OT) with secure IT infrastructure to maximize plant uptime, ensure regulatory compliance, and modernize industrial control systems.
     </p>
 
     <ul>
-        <li><strong>⚡ UK Electrical Compliance:</strong> City & Guilds 18th Edition (BS 7671).</li>
-        <li><strong>🎓 Academic Background:</strong> Advanced Higher Education in Fuels & Energy Engineering + BSc System Administration.</li>
-        <li><strong>🇬🇧 Right to Work:</strong> Skilled Worker Visa holder, eligible for sponsorship transfer.</li>
+        <li><strong><i class="fa-solid fa-bolt"></i> UK Compliance & Safety:</strong> City & Guilds 2382 18th Edition Wiring Regulations (BS 7671:2018+A2:2022) | Strict LOTO & Safe Systems of Work (SSoW).</li>
+        <li><strong><i class="fa-solid fa-graduation-cap"></i> Qualifications:</strong> Advanced Higher Education in Fuels & Energy Engineering (UK ENIC) | BSc in System Administration.</li>
+        <li><strong><i class="fa-solid fa-passport"></i> Right to Work:</strong> UK Skilled Worker Visa Holder (Eligible for immediate sponsorship transfer).</li>
     </ul>
 
     <hr>
 
-    <h2>🛠️ Core Engineering Pillars</h2>
+    <h2><i class="fa-solid fa-screwdriver-wrench"></i> Core Technical Capabilities</h2>
 
-    <h3>☀️ Renewable Energy & Battery Storage</h3>
+    <h3><i class="fa-solid fa-network-wired"></i> Grid Operations, Utilities & HV/LV Distribution</h3>
     <ul>
-        <li>Solar PV installation and precise electrical integration.</li>
-        <li>Commercial hybrid inverter configuration and tuning (Mecer, MUST, Synapse).</li>
-        <li>High-capacity LiFePO₄ battery bank commissioning and testing (24–96 kWh).</li>
-        <li>DC/AC surge protection systems and dynamic load balancing.</li>
+        <li><strong>Network Maintenance:</strong> Planned Preventative Maintenance (PPM) and reactive emergency fault response across regional HV/LV distribution networks.</li>
+        <li><strong>HV Switching & Safety:</strong> Execution of High-Voltage (HV) safe isolation protocols, earthing, bonding, and live switching operations under strict Permit-to-Work (PTW) systems.</li>
+        <li><strong>Asset Integrity:</strong> Substation condition monitoring, power transformer diagnostics, and insulation resistance (IR) testing.</li>
+        <li><strong>Power Quality:</strong> Comprehensive voltage drop calculations, load profiling, and technical site feasibility surveys.</li>
     </ul>
 
-    <h3>💧 Industrial Automation & Fluid Systems</h3>
+    <h3><i class="fa-solid fa-industry"></i> Manufacturing Automation & Process Plant Systems</h3>
     <ul>
-        <li>Rapid fault-finding and diagnostic testing on 400V three-phase motors.</li>
-        <li>Industrial pump installation, precision motor alignment, and mechanical repair.</li>
-        <li>Conveyor systems, pressure tank commissioning, and pneumatic fault diagnosis.</li>
-        <li>Motor Control Center (MCC) troubleshooting, Variable Speed Drive (VSD) installation, and strict LOTOTO safety compliance.</li>
+        <li><strong>Drive & Motor Control:</strong> Rapid diagnostic fault-finding and root-cause analysis (RCA) on 400V 3-phase motors, Motor Control Centres (MCCs), and Variable Speed Drives (VSDs/VFDs).</li>
+        <li><strong>Mechanical & Fluid Systems:</strong> Industrial pump installation, precision shaft alignment, conveyor systems, pressure vessels, and pneumatic control fault diagnosis.</li>
+        <li><strong>Workplace Compliance:</strong> Strict adherence to UK machinery safety standards, LOTO (Lockout/Tagout), and Safe Systems of Work in high-volume production environments.</li>
     </ul>
 
-    <h3>🌐 Grid Operations & High-Voltage Work</h3>
+    <h3><i class="fa-solid fa-solar-panel"></i> Renewables & Battery Energy Storage Systems (BESS)</h3>
     <ul>
-        <li>Planned Preventative Maintenance (PPM) and rapid emergency response on regional distribution networks.</li>
-        <li>High-Voltage (HV) safe isolation protocols, grounding, bonding, and live switching operations.</li>
-        <li>Substation asset monitoring, transformer diagnostics, and insulation failure checks.</li>
-        <li>Comprehensive voltage drop mapping and technical site engineering surveys.</li>
+        <li><strong>Commercial Solar & Storage:</strong> End-to-end installation, testing, and electrical integration of commercial Solar PV arrays and high-capacity LiFePO₄ BESS (24–96 kWh).</li>
+        <li><strong>Inverter & Load Management:</strong> Commissioning and parameter tuning of commercial hybrid inverters (Mecer, MUST, Synapse), implementing dynamic load balancing and peak-shaving strategies.</li>
+        <li><strong>Protection Systems:</strong> Design and installation of compliant DC/AC Surge Protection Devices (SPDs) and overcurrent protection to BS 7671 standards.</li>
     </ul>
 
     <hr>
 
-    <h2>🖥️ Operational Technology (OT) & Industry 4.0</h2>
-   <ul>
-        <li>Configuration of secure Linux/Windows server environments for industrial processing.</li>
-        <li>Industrial network architecture design, robust routing, and secure SCADA communication pathways.</li>
-        <li>Seamless delivery of real-time physical field asset data to cloud platforms.</li>
-        <li>Specialized capability in protecting automation systems against emerging cyber security risks.</li>
+    <h2><i class="fa-solid fa-server"></i> Operational Technology (OT) & Industry 4.0</h2>
+    <ul>
+        <li><strong>Industrial IT Infrastructure:</strong> Deployment and hardening of Linux and Windows server environments for mission-critical industrial data processing.</li>
+        <li><strong>SCADA & Telemetry:</strong> Industrial network architecture design, VLAN segmentation, routing, and secure SCADA/PLC communication pathways.</li>
+        <li><strong>IIoT & OT Security:</strong> Real-time telemetry integration from field assets to cloud analytics platforms, implementing network segmentation and access controls to mitigate OT cyber threats.</li>
     </ul>
 
     <hr>
 
-    <h2>📞 Contact</h2>
-    <p>Email: <strong>mclergy06@gmail.com</strong></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/clergy-m-66b4a922a">Connect with me</a></p>
-
-    
+    <h2><i class="fa-solid fa-address-card"></i> Contact</h2>
+    <div class="contact-links">
+        <p><i class="fa-solid fa-envelope"></i> Email: <strong>mclergy06@gmail.com</strong></p>
+        <p><i class="fa-brands fa-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/clergy-m-66b4a922a" target="_blank" rel="noopener noreferrer">Connect with Clergy Mandizvidza</a></p>
+    </div>
 
 </div>
 
